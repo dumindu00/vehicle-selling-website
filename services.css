@@ -148,7 +148,22 @@ nav .logo img {
     }
 }
 
+@media screen and (max-width: 768px) {
+    nav {
+        flex-direction: column;
+        gap: 10px;
+    }
 
+    .nav-links {
+        flex-direction: column;
+        gap: 10px;
+        align-items: center;
+    }
+
+    nav .logo img {
+        height: 40px;
+    }
+}
 
 
 footer {
