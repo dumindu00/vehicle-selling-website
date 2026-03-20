@@ -1,5 +1,142 @@
 
-/* FOOTER */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+header {
+    background: #111;
+    padding: 10px 20px;
+}
+
+nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between; 
+    max-width: 1200px;
+    margin: auto;
+}
+
+nav .logo img {
+    height: 50px; 
+    display: block;
+    border-radius: 44px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
+    color: white;
+    text-decoration: none;
+    font-size: 16px;
+    transition: 0.3s;
+}
+
+.nav-links a:hover {
+    color: #f4c542;
+}
+
+
+
+
+
+
+.contact {
+    padding: 60px 20px;
+    text-align: center;
+    background: #f7f7f7;
+}
+
+.contact h1 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #111;
+}
+
+
+
+.contact {
+    padding: 60px 20px;
+    background: #f7f7f7;
+    text-align: center;
+}
+
+.contact h1 {
+    font-size: 36px;
+    margin-bottom: 40px;
+    color: #111;
+    position: relative;
+}
+
+
+.contact h1::after {
+    content: "";
+    width: 80px;
+    height: 4px;
+    background: #f4c542;
+    display: block;
+    margin: 10px auto 0;
+    border-radius: 2px;
+}
+
+
+.branch-container {
+    display: flex;
+    flex-direction: column;
+    gap: 25px;
+    max-width: 600px;
+    margin: auto;
+}
+
+
+.branch-card {
+    background: white;
+    padding: 25px 30px;
+    border-radius: 12px;
+    text-align: center;
+    box-shadow: 0 8px 20px rgba(0,0,0,0.1);
+    transition: 0.3s ease;
+}
+
+.branch-card h2 {
+    margin-bottom: 10px;
+    color: #111;
+}
+
+.branch-card p {
+    margin: 8px 0;
+    color: #555;
+    line-height: 1.5;
+}
+
+.branch-card:hover {
+    transform: translateY(-8px);
+    box-shadow: 0 12px 25px rgba(0,0,0,0.2);
+}
+
+.branch-card a {
+    color: #111;
+    text-decoration: none;
+    font-weight: bold;
+}
+
+.branch-card a:hover {
+    color: #f4c542;
+}
+
+
+
+
+
+
+
+
 footer {
     background: #111;
     color: white;
