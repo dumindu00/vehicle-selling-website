@@ -1,4 +1,4 @@
-/* RESET */
+
 * {
     margin: 0;
     padding: 0;
@@ -6,29 +6,43 @@
     font-family: Arial, sans-serif;
 }
 
-/* NAVBAR */
+
 header {
     background: #111;
-    padding: 15px;
+    padding: 10px 20px;
 }
 
 nav {
     display: flex;
-    justify-content: center;
-    gap: 25px;
+    align-items: center;
+    justify-content: space-between; 
+    max-width: 1200px;
+    margin: auto;
 }
 
-nav a {
+nav .logo img {
+    height: 50px; 
+    display: block;
+    border-radius: 44px;
+}
+
+.nav-links {
+    display: flex;
+    gap: 30px;
+}
+
+.nav-links a {
     color: white;
     text-decoration: none;
+    font-size: 16px;
     transition: 0.3s;
 }
 
-nav a:hover {
+.nav-links a:hover {
     color: #f4c542;
 }
 
-/* HERO */
+
 .about-hero {
     height: 250px;
     background: url("images/showrooms/about.webp") no-repeat center/cover;
@@ -53,7 +67,7 @@ nav a:hover {
     animation: fadeIn 2s;
 }
 
-/* ABOUT TEXT */
+
 .about-content {
     padding: 40px;
     text-align: center;
@@ -64,7 +78,7 @@ nav a:hover {
     margin-bottom: 15px;
 }
 
-/* SHOWROOMS */
+
 .showrooms {
     padding: 40px;
     text-align: center;
@@ -98,7 +112,7 @@ nav a:hover {
     box-shadow: 0 5px 15px rgba(0,0,0,0.3);
 }
 
-/* FOOTER */
+
 footer {
     background: #111;
     color: white;
@@ -110,7 +124,6 @@ footer ul {
     list-style: none;
 }
 
-/* ANIMATIONS */
 @keyframes fadeIn {
     from {opacity: 0;}
     to {opacity: 1;}

@@ -6,28 +6,41 @@
     font-family: Arial, sans-serif;
 }
 
+
 header {
     background: #111;
-    padding: 15px 0;
+    padding: 10px 20px;
 }
 
 nav {
     display: flex;
-    justify-content: center;
+    align-items: center;
+    justify-content: space-between; 
+    max-width: 1200px;
+    margin: auto;
+}
+
+nav .logo img {
+    height: 50px; 
+    display: block;
+    border-radius: 44px;
+}
+
+.nav-links {
+    display: flex;
     gap: 30px;
 }
 
-nav a {
+.nav-links a {
     color: white;
     text-decoration: none;
     font-size: 16px;
     transition: 0.3s;
 }
 
-nav a:hover {
+.nav-links a:hover {
     color: #f4c542;
 }
-
 
 .vehicle-page {
     padding: 40px;
@@ -108,4 +121,21 @@ nav a:hover {
 
 .hidden {
     display: none;
+}
+
+
+
+footer {
+    background: #111;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+footer ul {
+    list-style: none;
+}
+
+footer li {
+    margin: 5px 0;
 }
